@@ -341,19 +341,3 @@ Boot.dev
 
 </div>
 
-<br>
-
-## 📝 Draft changelog (delete this section before publishing)
-
-Nothing was removed. These are the only changes, with the old wording quoted so you can put it back.
-
-1. **Headline** — was `### Frontend Developer building full-stack projects | React, Next.js, Node.js & TypeScript` → now `### Full-Stack Developer with a backend focus — Node.js, Express, PostgreSQL, TypeScript, and systems that hold under concurrency`.
-2. **About Me, line 2** — was `- 💻 Frontend & Web Developer based in **Egypt**` → now `- 💻 **Full-Stack Developer with a backend focus**, based in **Egypt**`.
-3. **About Me, line 3** — was `- 🎯 Focused on **React, Next.js, TypeScript, Tailwind CSS**, and building clean, well-structured UI` → now the Node / Express / PostgreSQL line. React and Next.js stay in it, in the second half.
-4. **About Me, line 4** — was `- 🧠 Also comfortable with **backend fundamentals** — Node.js, Express, and database design` → now the transactions / row locks / token rotation line, which SOUT and MealBridge both back in code.
-5. **Added** — one About Me bullet (Docker + Nginx), an "Infrastructure, caching & real-time" badge row, and the "What I've Built" section with four projects and a short list of the rest.
-6. **Added at your request** — Zustand and TanStack Query badges in the Frontend row, and a NestJS badge in the Backend row. NestJS is not attached to any project here: there is no NestJS repo yet. Its real home is the Experience section near the top.
-7. **Added at your request** — one About Me bullet and a graduation-project entry: DICOM validation, a separate FastAPI inference service, and each analysis session stored in PostgreSQL. Worded as integrating an AI service into a real system, not as training models. No repo link on it, because that repo is private.
-8. **Added at your request** — a short Experience section: `Backend Developer (NestJS) — DevOra`, in your own wording. No dates, no responsibilities, no numbers. You said the details get filled in when you finish it, so it stays that light.
-9. **Untouched** — Languages, Currently Learning, the Frontend / Backend / Databases badge rows, all 12 certifications with their links, Connect With Me, and the email and phone line.
-
